@@ -26,13 +26,13 @@ specific_NumberArr=np.full(4,5)
 print("The 1D array of specific number:",specific_NumberArr)
 specific_2dArr=np.full([3,3],8)
 print("The 2D array of specific Number :",specific_2dArr)
-print("THE IDENTICAL MATRIX IN NUMPY")
+print("THE IDENTITY MATRIX IN NUMPY")
 #np.eye()
 identical_Arr=np.eye(4)
-print("the identical matrix that have 1 in diagnol and 0 at non-diagnol",identical_Arr)
+print("the identity matrix that have 1 in diagonal and 0 at non-diagonal",identical_Arr)
 print("SHAPE OF ARRAY")
 #.shape attribute tells us about shape
-print("First Number Represents the rows , 2nd number represents colounms.the shape of array is :",array.shape)
+print("First Number Represents the rows , 2nd number represents columns.the shape of array is :",array.shape)
 print("SIZE OF ARRAY")
 #.size attribute tells us that how many elements are there in array
 print("the size f array is :",arr.size)
@@ -45,8 +45,5 @@ print("TYPE OF ARRAY")
 typeArr=np.array([1.2,2.2,3.3,4.4])
 print("the type of array :",typeArr.dtype)
 print("TO CHANGE THE TYPE OF ARRAY")
-#.astye(new_type)
+#.astype(new_type)
 print("change the type of array:",typeArr.astype(int))
-
-
-

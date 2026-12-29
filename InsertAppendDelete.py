@@ -3,7 +3,7 @@ rray=np.array([1,2,3,4,5,6,7,8])
 print("the array :",rray)
 print("INSERTING IN ARRAYS")
 #insert() method is to add elements to specific index in array
-#insert(arr_name,index,value,axis),axis0 means row , axis1 means colounm
+#insert(arr_name,index,value,axis),axis0 means row , axis1 means column
 print("to insert element in array at specific index")
 Array1=np.insert(rray,3,20,axis=0)
 print(Array1)
@@ -13,13 +13,13 @@ print("APPEND IN ARRAYS")
 #np.append(arr_name,value)
 print("the original array : ",rray)
 Array2=np.append(rray,30)
-print("to add elemt in the end",Array2)
+print("to add element in the end",Array2)
 
 print("APPEND IN 2D ARRAYS")
 Array=np.array([[10,20,30],[40,50,60]])
-#to insert colounm at index 1
+#to insert column at index 1
 array3=np.insert(Array,1,[80,90],axis=1)
-print("to insert colounm at index",array3)
+print("to insert column at index",array3)
 
 print("REMOVING ELEMENTS IN ARRAYS")
 #delete() remove the element form specific index.

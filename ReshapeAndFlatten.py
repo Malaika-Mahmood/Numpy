@@ -10,9 +10,9 @@ print("From 1D TO 2D", Array.reshape(2,3))
 
 print("FLATTENING IN NUMPY")
 
-"""two funtions for converting multidimensisonal to 1D
+"""two functions for converting multidimensional to 1D
     .ravel() returns view , change the original Array.
-    .flatten() makes a copt , dont effect on original Array.
+    .flatten() makes a copy , don't effect on original Array.
 """
 arr=np.array([[5,10,15,20,25],[80,90,10,20,30]])
 print("The original array is : ",arr)
